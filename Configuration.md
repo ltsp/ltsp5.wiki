@@ -28,20 +28,18 @@ The ltsp-server.conf file can be used to set configuration settings for your LTS
 
 `
 
-The LTSP base directory. Defaults to "/opt/ltsp".
+The LTSP base directory. Defaults to "/opt/ltsp".\
 `BASE="/opt/ltsp"`
 
-Space-separated list of TFTP directories to update kernels and initrd's to.
-Defaults to "/var/lib/tftpboot /tftpboot /srv/tftp".
+Space-separated list of TFTP directories to update kernels and initrd's to.Defaults to "/var/lib/tftpboot /tftpboot /srv/tftp".\
 `TFTP_DIRS="/var/lib/tftpboot /tftpboot /srv/tftp"`
 
-# The LTSP subdirectory within the TFTP base directory.
-# Defaults to "ltsp".
-TFTP_BOOT_DIR="ltsp"
+The LTSP subdirectory within the TFTP base directory. Defaults to "ltsp".\
+`TFTP_BOOT_DIR="ltsp"`
 
 `
 
-### <a name="configuration_ltsp-build-client.conf"></a>ltsp-build-client.conf
+# <a name="configuration_ltsp-build-client.conf"></a>ltsp-build-client.conf
 
 This file contains the install profile for ltsp-build-client. Most options of this command are distro specific. To view these, consult the documentation of your distro.
 
