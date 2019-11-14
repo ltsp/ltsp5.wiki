@@ -159,18 +159,18 @@ Wireless network cards generally do not support PXE.
 
 If your network card in the thin client doesn't have a boot ROM built in, and you don't have access to an EPROM burner, have no fear! Chances are, that old machine has a floppy drive, or CD-ROM in it. If so, then you can use local media to boot the thin client.
 
-#### <a name="ltsp_floppy"></a>Floppy Disk
+#### <a name="ltsp_local_floppy"></a>Floppy Disk
 
 Booting Etherboot from a floppy is an excellent way of booting an LTSP thin client that doesn't have a boot ROM. Etherboot is loaded in the boot sector of the floppy. Then, it will act just like a boot ROM. The boot code will be executed, the network card will be initialized, and the kernel will be loaded from the network server.
 
-#### <a name="ltsp_hard"></a>Hard Disk
+#### <a name="ltsp_local_hard"></a>Hard Disk
 
 The hard disk can be used with LILO or GRUB, to load the Linux kernel and initrd. You can also load the Etherboot bootrom image from the hard disk, and it will act like a bootrom.
 
-#### <a name="ltsp_cd"></a>CD-ROM
+#### <a name="ltsp_local_cd"></a>CD-ROM
 
 A bootable CD-ROM can be loaded either with a Linux kernel, or an Etherboot image.
 
-#### <a name="ltsp_usb"></a>USB Memory device
+#### <a name="ltsp_local_usb"></a>USB Memory device
 
 Just like a CD-ROM, Floppy disk and Hard disk, you can use a USB Memory device to boot an Etherboot module.
