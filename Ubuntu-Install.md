@@ -14,9 +14,9 @@ Contents
 -   [3 Installing LTSP](#install_LTSP)
     -   [3.1 a) Installing LTSP in "chrootless" (previously pnp) mode](#chrootless)
     -   [3.2 b) Installing LTSP in "chroot" mode](#chroot)
--   [4 Configuring dnsmasq](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Configuring_dnsmasq)
-    -   [4.1 a) Single NIC (ProxyDHCP)](http://wiki.ltsp.org/wiki/Installation/Ubuntu#a.29_Single_NIC_.28ProxyDHCP.29)
-    -   [4.2 b) Dual NIC (Classic DHCP)](http://wiki.ltsp.org/wiki/Installation/Ubuntu#b.29_Dual_NIC_.28Classic_DHCP.29)
+-   [4 Configuring dnsmasq](#configuring_dnsmasq)
+    -   [4.1 a) Single NIC (ProxyDHCP)](#single_nic)
+    -   [4.2 b) Dual NIC (Classic DHCP)](#dual_nic)
 -   [5 Editing lts.conf](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Editing_lts.conf)
 -   [6 See also](http://wiki.ltsp.org/wiki/Installation/Ubuntu#See_also)
 -   [7 Comments](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Comments)
@@ -70,18 +70,18 @@ ltsp-update-image
 
 Note that if you want to install more programs afterwards, in "chrootless" LTSP you'd use `apt install xxx && ltsp-update-image -c /`, while in "chroot" LTSP you'd use `ltsp-chroot apt install xxx && ltsp-update-image`. The rest of the steps are the same both for "chrootless" and "chroot" LTSP. It's also easy to use both modes (chroots and the server /), but it's outside the scope of this document.
 
-Configuring dnsmasq
--------------------
+### <a name="configuring_dnsmasq"></a>Configuring dnsmasq
+----------------------
 
 A few years ago, LTSP started recommending dnsmasq instead of tftpd-hpa/isc-dhcp-server, because it supports both the classic DHCP mode and the ProxyDHCP mode. Select the section below that best suits you. In all cases, it's recommended to use the default Network Manager for managing the network connection, instead of modifying /etc/network/interfaces. Additionally, you may choose to append `--enable-dns` in the commands below, to configure dnsmasq to act as a DNS server as well, which will then speed up DNS lookups and allow you to easily blacklist certain sites if you need to. If you don't, you might need to define something like DNS_SERVER="8.8.8.8 8.8.4.4" in lts.conf. Finally, if you already configured dnsmasq in the past, you may append `--overwrite` to overwrite your previous configuration.
 
-### a) Single NIC (ProxyDHCP)
+### <a name="single_nic"></a>a) Single NIC (ProxyDHCP)
 
 This is the easiest mode as it usually doesn't require any changes in the network topology. The server, the clients and the router are all connected to the same switch(es). The IP leases are managed by the router, or an external DHCP server like proxmox or Windows. No configuration changes to the existing DHCP server are necessary. Dnsmasq will be configured in ProxyDHCP mode, which means that it will only send the boot filename and rootpath DHCP options when a client asks for an IP.
 
 ltsp-config dnsmasq
 
-### b) Dual NIC (Classic DHCP)
+### <a name="dual_nic"></a>b) Dual NIC (Classic DHCP)
 
 In this mode, the LTSP server has two NICs; one faces the Internet and the other is connected to a dedicated switch with just the LTSP clients. To make configuration easier, LTSP expects you to set up a static IP of 192.168.67.1 for the internal subnet. Then, run the following commands:
 
