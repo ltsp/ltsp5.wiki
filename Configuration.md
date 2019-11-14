@@ -15,7 +15,7 @@ Contents
 
  |
 
-<a name="configuration_server"><configuration_ltsp-server.conf/a>Server
+<a name="configuration_server"></a>configuration_ltsp-server.conf
 ------
 
 The server variables can be set in multiple configuration files, one for each [command](http://wiki.ltsp.org/wiki/Commands "Commands"). A special file is the common configuration file. This file is intended for the variables that are shared with all commands, but can also be used to set the configuration files of all commands.
