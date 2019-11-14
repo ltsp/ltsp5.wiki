@@ -1,4 +1,4 @@
-### Contents
+# Contents
 --------
 
  -   [1 Server](#configuration_server)\
@@ -20,7 +20,7 @@
 
 The server variables can be set in multiple configuration files, one for each [command](http://wiki.ltsp.org/wiki/Commands "Commands"). A special file is the common configuration file. This file is intended for the variables that are shared with all commands, but can also be used to set the configuration files of all commands.
 
-### <a name="configuration_ltsp-server.conf"></a>ltsp-server.conf
+# <a name="configuration_ltsp-server.conf"></a>ltsp-server.conf
 
 The ltsp-server.conf file can be used to set configuration settings for your LTSP server environment. This file is sourced by all server commands but each variable can be overwritten by giving available command line options.
 
@@ -28,8 +28,8 @@ The ltsp-server.conf file can be used to set configuration settings for your LTS
 
 `
 
-# The LTSP base directory. Defaults to "/opt/ltsp".
-BASE="/opt/ltsp"
+The LTSP base directory. Defaults to "/opt/ltsp".
+`BASE="/opt/ltsp"`
 
 # Space-separated list of TFTP directories to update kernels and initrd's to.
 # Defaults to "/var/lib/tftpboot /tftpboot /srv/tftp".
