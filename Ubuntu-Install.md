@@ -10,7 +10,7 @@ Contents
  [[hide](http://wiki.ltsp.org/wiki/Installation/Ubuntu#)] 
 
 -   [1 Server installation](#server_install)
--   [2 Adding the Greek schools PPA](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Adding_the_Greek_schools_PPA)
+-   [2 Adding the Greek schools PPA](#greek_PPA)
 -   [3 Installing LTSP](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Installing_LTSP)
     -   [3.1 a) Installing LTSP in "chrootless" (previously pnp) mode](http://wiki.ltsp.org/wiki/Installation/Ubuntu#a.29_Installing_LTSP_in_.22chrootless.22_.28previously_pnp.29_mode)
     -   [3.2 b) Installing LTSP in "chroot" mode](http://wiki.ltsp.org/wiki/Installation/Ubuntu#b.29_Installing_LTSP_in_.22chroot.22_mode)
@@ -31,8 +31,8 @@ Use an "ubuntu-*-desktop.iso" to install the server, and not an "ubuntu-server.i
 apt purge --yes --auto-remove mate-hud snapd
 apt install --yes synaptic
 
-Adding the Greek schools PPA
-----------------------------
+### <a name="greek_PPA"></a>Adding the Greek schools PPA
+-------------------------------
 
 The [Greek schools PPA](https://launchpad.net/~ts.sch.gr/+archive/ubuntu/ppa) is maintained by LTSP developers and offers new LTSP releases that are a lot more stable than those in the Ubuntu repositories. To add it to your sources, run the following commands as root:
 
