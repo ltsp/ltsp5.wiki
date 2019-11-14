@@ -47,11 +47,11 @@ This file contains the install profile for ltsp-build-client. Most options of th
 
 `
 
-# The arch or name to install.
-ARCH=i686
+**The arch or name to install.**
+`ARCH=i686`
 
-# The packages to deinstall from the finished chroot.
-EXCLUDE="man-pages"
+**The packages to deinstall from the finished chroot.**
+`EXCLUDE="man-pages"`
 
 `
 
