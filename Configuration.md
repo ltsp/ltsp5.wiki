@@ -1,10 +1,10 @@
 ### Contents
 --------
 
- -   [1 Server](#configuration_server)
-    -   [1.1 ltsp-server.conf](#configuration_ltsp-server.conf)
-    -   [1.2 ltsp-build-client.conf](#configuration_ltsp-build-client.conf)
-    -   [1.3 ltsp-chroot.conf](#configuration_ltsp-chroot.conf)
+ -   [1 Server](#configuration_server)\
+    -   [1.1 ltsp-server.conf](#configuration_ltsp-server.conf)\
+    -   [1.2 ltsp-build-client.conf](#configuration_ltsp-build-client.conf)\
+    -   [1.3 ltsp-chroot.conf](#configuration_ltsp-chroot.conf)\
 -   [2 Client](#configuration_client)
     -   [2.1 Format](#configuration_client_format)
         -   [2.1.1 Section Headings](#configuration_client_section_headings)
