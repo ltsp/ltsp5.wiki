@@ -113,11 +113,7 @@ After the section heading, you can then define variables. Variables are either b
 
 lts.conf
 
-`
-
-VARIABLE = value
-
-`
+`VARIABLE = value`
 
 Comments can be inserted into the file for your documentation purposes. Comments start with a # character, and everything after the # for the rest of the line is considered a comment.
 
