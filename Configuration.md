@@ -20,7 +20,7 @@
 
 The server variables can be set in multiple configuration files, one for each [command](http://wiki.ltsp.org/wiki/Commands "Commands"). A special file is the common configuration file. This file is intended for the variables that are shared with all commands, but can also be used to set the configuration files of all commands.
 
-# <a name="configuration_ltsp-server.conf"></a>ltsp-server.conf
+## <a name="configuration_ltsp-server.conf"></a>ltsp-server.conf
 
 The ltsp-server.conf file can be used to set configuration settings for your LTSP server environment. This file is sourced by all server commands but each variable can be overwritten by giving available command line options.
 
@@ -39,7 +39,7 @@ The LTSP subdirectory within the TFTP base directory. Defaults to "ltsp".\
 
 `
 
-# <a name="configuration_ltsp-build-client.conf"></a>ltsp-build-client.conf
+## <a name="configuration_ltsp-build-client.conf"></a>ltsp-build-client.conf
 
 This file contains the install profile for ltsp-build-client. Most options of this command are distro specific. To view these, consult the documentation of your distro.
 
@@ -59,7 +59,7 @@ You can also have multiple ltsp-build-client configuration files, each on functi
 
 `root@server #``ltsp-build-client --config /etc/ltsp/ltsp-build-client-xbmc.conf`
 
-### <a name="configuration_ltsp-chroot.conf"></a>ltsp-chroot.conf
+## <a name="configuration_ltsp-chroot.conf"></a>ltsp-chroot.conf
 
 This file contains options for [ltsp-chroot](http://wiki.ltsp.org/wiki/Ltsp-chroot "Ltsp-chroot"). When you have multiple architectures or names, typically only the MOUNT_ALL option is used.
 
