@@ -9,7 +9,7 @@ Contents
 
  [[hide](http://wiki.ltsp.org/wiki/Installation/Ubuntu#)] 
 
--   [1 Server installation]i(#server_installation)
+-   [1 Server installation](#server_installation)
 -   [2 Adding the Greek schools PPA](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Adding_the_Greek_schools_PPA)
 -   [3 Installing LTSP](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Installing_LTSP)
     -   [3.1 a) Installing LTSP in "chrootless" (previously pnp) mode](http://wiki.ltsp.org/wiki/Installation/Ubuntu#a.29_Installing_LTSP_in_.22chrootless.22_.28previously_pnp.29_mode)
