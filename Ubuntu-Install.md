@@ -92,7 +92,7 @@ systemctl restart network-manager
 
 The last three commands fetch and activate a script that automatically enables NAT for the 192.168.67.x subnet, so that if you have fat clients, they'll be able to access the Internet.
 
-Editing lts.conf
+### <a name="lts.conf"></a>Editing lts.conf
 ----------------
 
 The configuration for the clients, like screen resolution etc, is maintained in a file called lts.conf. To create and start editing it, run:
