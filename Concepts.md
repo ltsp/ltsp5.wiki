@@ -9,7 +9,7 @@ Contents
         -   [2.1.1 Wired](#ltsp_wired)
         -   [2.1.2 Wireless](#ltsp_wireless)
     -   [2.2 Software](#ltsp_software)
-        -   [2.2.1 DHCP (Dynamic Host Configuration Protocol)](ltsp_dhcp)
+        -   [2.2.1 DHCP (Dynamic Host Configuration Protocol)](#ltsp_dhcp)
         -   [2.2.2 DNS (Domain Name System)](#ltsp_dns)
         -   [2.2.3 NTP (Network Time Protocol)](#ltsp_ntp)
         -   [2.2.4 Web Server](#ltsp_web_server)
