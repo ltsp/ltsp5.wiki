@@ -18,8 +18,8 @@ Contents
     -   [4.1 a) Single NIC (ProxyDHCP)](#single_nic)
     -   [4.2 b) Dual NIC (Classic DHCP)](#dual_nic)
 -   [5 Editing lts.conf](#lts.conf)
--   [6 See also](http://wiki.ltsp.org/wiki/Installation/Ubuntu#See_also)
--   [7 Comments](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Comments)
+-   [6 See also](#see_also)
+-   [7 Comments](#comments)
 
  |
 
@@ -100,7 +100,7 @@ The configuration for the clients, like screen resolution etc, is maintained in 
 ltsp-config lts.conf
 xdg-open /var/lib/tftpboot/ltsp/*/lts.conf
 
-See also
+<a name="see_also"></a>See also
 --------
 
 -   [lts.conf manpage](http://manpages.ubuntu.com/lts.conf)
@@ -109,7 +109,7 @@ See also
 -   [ltsp-config manpage](http://manpages.ubuntu.com/ltsp-config)
 -   [ltsp-chroot manpage](http://manpages.ubuntu.com/ltsp-chroot)
 
-Comments
+<a name="comments"></a>Comments
 ========
 
 This page is maintained by <https://launchpad.net/~alkisg>, please don't edit it but send a mail with your suggested improvements to the author instead. I know this doesn't align with the usual wiki spirit, but in my experience when many people edit the same page it ends up being unmaintained. IMHO it's best if different people maintain different pages.
