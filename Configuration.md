@@ -98,11 +98,10 @@ The format of the lts.conf allows for "default" settings and individual thin cli
 
 lts.conf
 
-`
 
-[Default]
+`[Default]`
 
-`
+
 
 ## <a name="configuration_client_section_headings"></a>Section Headings
 
