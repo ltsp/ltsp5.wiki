@@ -185,20 +185,3 @@ After booting a thin client, the file is located in /etc/lts.conf on the client.
     You can view its source [alt-shift-e]")
 -   [View history](http://wiki.ltsp.org/mediawiki/index.php?title=Configuration&action=history "Past revisions of this page [alt-shift-h]")
 
-##### Navigation
-
--   [HOME](http://www.ltsp.org)
--   [BENEFITS](http://www.ltsp.org/benefits)
--   [DOCS](http://wiki.ltsp.org/wiki/LTSPedia)
--   [DOWNLOAD](http://www.ltsp.org/download)
--   [SUCCESS STORIES](http://www.ltsp.org/stories)
--   [SUPPORT](http://www.ltsp.org/support)
--   [CONTRIBUTE](http://www.ltsp.org/contribute)
-
-##### Toolbox
-
--   [What links here](http://wiki.ltsp.org/wiki/Special:WhatLinksHere/Configuration "A list of all wiki pages that link here [alt-shift-j]")
--   [Related changes](http://wiki.ltsp.org/wiki/Special:RecentChangesLinked/Configuration "Recent changes in pages linked from this page [alt-shift-k]")
--   [Special pages](http://wiki.ltsp.org/wiki/Special:SpecialPages "A list of all special pages [alt-shift-q]")
--   [Printable version](http://wiki.ltsp.org/mediawiki/index.php?title=Configuration&printable=yes)
--   [Permanent link](http://wiki.ltsp.org/mediawiki/index.php?title=Configuration&oldid=608 "Permanent link to this revision of the page")
