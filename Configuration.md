@@ -37,23 +37,17 @@ Space-separated list of TFTP directories to update kernels and initrd's to.Defau
 The LTSP subdirectory within the TFTP base directory. Defaults to "ltsp".\
 `TFTP_BOOT_DIR="ltsp"`
 
-`
-
 ## <a name="configuration_ltsp-build-client.conf"></a>ltsp-build-client.conf
 
 This file contains the install profile for ltsp-build-client. Most options of this command are distro specific. To view these, consult the documentation of your distro.
 
 /etc/ltsp/ltsp-build-client.conf
 
-`
-
-**The arch or name to install.**
+**The arch or name to install.**\
 `ARCH=i686`
 
-**The packages to deinstall from the finished chroot.**
+**The packages to deinstall from the finished chroot.**\
 `EXCLUDE="man-pages"`
-
-`
 
 You can also have multiple ltsp-build-client configuration files, each on functioning as a different install profile. To call a custom config file do the following:
 
@@ -61,33 +55,29 @@ You can also have multiple ltsp-build-client configuration files, each on functi
 
 ## <a name="configuration_ltsp-chroot.conf"></a>ltsp-chroot.conf
 
-This file contains options for [ltsp-chroot](http://wiki.ltsp.org/wiki/Ltsp-chroot "Ltsp-chroot"). When you have multiple architectures or names, typically only the MOUNT_ALL option is used.
+This file contains options for ltsp-chroot. When you have multiple architectures or names, typically only the MOUNT_ALL option is used.
 
 /etc/ltsp/ltsp-chroot.conf
 
-`
+**The arch or name to mount.**\
+`ARCH=i686`
 
-# The arch or name to mount.
-ARCH=i686
+**Whether the package cache should be mounted.**\
+`MOUNT_PACKAGE_CACHE=true`
 
-# Whether the package cache should be mounted.
-MOUNT_PACKAGE_CACHE=true
+**Whether the dev should be mounted.**\
+`MOUNT_DEV=false`
 
-# Whether the dev should be mounted.
-MOUNT_DEV=false
+**Whether the proc should be mounted.**\
+`MOUNT_PROC=false`
 
-# Whether the proc should be mounted.
-MOUNT_PROC=false
+**Whether all should be mounted.**\
+`MOUNT_ALL=false`
 
-# Whether all should be mounted.
-MOUNT_ALL=false
+**Whether /etc/resolv.conf should be copied.**\
+`COPY_RESOLV_CONF=true`
 
-# Whether /etc/resolv.conf should be copied.
-COPY_RESOLV_CONF=true
-
-`
-
-<a name="configuration_client"></a>Client
+# <a name="configuration_client"></a>Client
 ------
 
 By default, most thin clients will automatically configure themselves correctly, and just work when they're plugged in. However, sometimes you may wish to customize their behaviour. You would do this by editing the *lts.conf* file.
@@ -100,7 +90,7 @@ For viewing all client settings, you have several options:
 -   [online](http://manpages.ubuntu.com/manpages/man5/lts.conf.5.html) on Ubuntu.com
 -   [docbook xml](http://bazaar.launchpad.net/~ltsp-docwriters/ltsp/ltsp-docs-trunk/view/head:/lts.conf.xml) source
 
-### <a name="configuration_client_format"></a>Format
+## <a name="configuration_client_format"></a>Format
 
 When LTSP was designed, one of the issues that needed to be dealt with was varying hardware configurations for the thin client. Certainly, whatever combination of processor, network card and video card available today would not be available in 3 months, when you want to add more thin clients to the network. So, LTSP devised a way of specifying the configuration of each thin client.
 
@@ -114,11 +104,11 @@ lts.conf
 
 `
 
-#### <a name="configuration_client_section_headings"></a>Section Headings
+## <a name="configuration_client_section_headings"></a>Section Headings
 
 Section headings begin with an identifier in the form [Default] which is used for all computers as mentioned above, and [MAC address] for individual workstations, in the form of [XX:XX:XX:XX:XX:XX], where X is the digits 0-9, or A-F. You can usually read the MAC address for a network card from a sticker on the card itself, or use some kind of network tool to discover it. The best way to check for the MAC address of the machine is by starting it up, checking its IP number and doing a *arp* on the server, this should then tell you which IP number has which MAC address.
 
-#### <a name="configuration_client_variable_assignments"></a>Variable Assignments
+## <a name="configuration_client_variable_assignments"></a>Variable Assignments
 
 After the section heading, you can then define variables. Variables are either boolean values, requiring a True/False or Y/N answer, or string values. Note that you can either use True or False, Yes or No, or Y or N. Whichever you prefer. Other variables may simply be strings, supplied after the = sign. The general format of an assignment looks like:
 
@@ -132,7 +122,7 @@ VARIABLE = value
 
 Comments can be inserted into the file for your documentation purposes. Comments start with a # character, and everything after the # for the rest of the line is considered a comment.
 
-#### <a name="configuration_client_like"></a>LIKE
+## <a name="configuration_client_like"></a>LIKE
 
 The LIKE keyword allows you to define a general set of parameters under a unique identifier, and then assign individual workstations that set of parameters using the LIKE keyword. An example will illustrate it's use.
 
@@ -140,28 +130,26 @@ Let's assume you have 3 kinds of thin clients on your network. One set, which ar
 
 lts.conf
 
-`
+`[Default]`
 
-[Default]
+`[Lab]`
+  `X_COLOR_DEPTH = 16`
+  `X_MODE_0 = 1024x768`
 
-[Lab]
-  X_COLOR_DEPTH = 16
-  X_MODE_0 = 1024x768
+`[Lowram]`
+  `X_VIDEO_RAM = 8096`
 
-[Lowram]
-  X_VIDEO_RAM = 8096
+`[00:40:32:71:77:A1]`
+  `LIKE = Lab`
 
-[00:40:32:71:77:A1]
-  LIKE = Lab
+`[00:70:84:BB:27:52]`
+  `LIKE = Lowram`
 
-[00:70:84:BB:27:52]
-  LIKE = Lowram
 
-`
 
 As you can see, using the LIKE keyword can make your lts.conf more readable, by allowing you to group related parameters together into a single symbolic name.
 
-### <a name="configuration_client_file"></a>File
+## <a name="configuration_client_file"></a>File
 
 After booting a thin client, the file is located in /etc/lts.conf on the client. The file itself is parsed by LTSP to retrieve the values, but you can also view this yourself when on the client:
 
