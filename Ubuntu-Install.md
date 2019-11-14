@@ -11,7 +11,7 @@ Contents
 
 -   [1 Server installation](#server_install)
 -   [2 Adding the Greek schools PPA](#greek_PPA)
--   [3 Installing LTSP](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Installing_LTSP)
+-   [3 Installing LTSP](#install_LTSP)
     -   [3.1 a) Installing LTSP in "chrootless" (previously pnp) mode](http://wiki.ltsp.org/wiki/Installation/Ubuntu#a.29_Installing_LTSP_in_.22chrootless.22_.28previously_pnp.29_mode)
     -   [3.2 b) Installing LTSP in "chroot" mode](http://wiki.ltsp.org/wiki/Installation/Ubuntu#b.29_Installing_LTSP_in_.22chroot.22_mode)
 -   [4 Configuring dnsmasq](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Configuring_dnsmasq)
@@ -39,7 +39,7 @@ The [Greek schools PPA](https://launchpad.net/~ts.sch.gr/+archive/ubuntu/ppa) is
 add-apt-repository --yes ppa:ts.sch.gr
 apt update
 
-Installing LTSP
+### <a name="install_LTSP"></a>Installing LTSP
 ---------------
 
 There are two methods to maintain the virtual disk for the clients. Read the following two paragraphs and select the one that best fits your use case. Usually the chrootless method is recommended, but it's easy to switch between them afterwards.
