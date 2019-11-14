@@ -46,7 +46,7 @@ There are two methods to maintain the virtual disk for the clients. Read the fol
 
 [Epoptes](http://epoptes.org), a client monitoring tool, is included in the following commands, omit it if you don't need it.
 
-### a) Installing LTSP in "chrootless" (previously pnp) mode
+### <a name="chrootless"</a>a) Installing LTSP in "chrootless" (previously pnp) mode
 
 The easiest method to install LTSP is to use the server root (/) as the template for the client disk. This allows you to maintain a single installation graphically (no chroot commands involved) for the server and the clients, while supporting both thin and fat clients. The downside is that it requires the server to have the same architecture as the clients, i.e. if any of your clients are 32bit, you'd need to install the server with the [i386 CD](http://cdimage.ubuntu.com/ubuntu-mate/releases/18.04.1/release/ubuntu-mate-18.04.1-desktop-i386.iso).
 
@@ -54,7 +54,7 @@ apt install --yes --install-recommends ltsp-server-standalone ltsp-client epopte
 gpasswd -a ${SUDO_USER:-$USER} epoptes
 ltsp-update-image --cleanup /
 
-### b) Installing LTSP in "chroot" mode
+### <a name="chroot"></a>b) Installing LTSP in "chroot" mode
 
 The traditional method to install LTSP is to run `ltsp-build-client` to generate an /opt/ltsp/amd64 chroot which will be used for the virtual client disk:
 
