@@ -17,7 +17,7 @@ Contents
 -   [4 Configuring dnsmasq](#configuring_dnsmasq)
     -   [4.1 a) Single NIC (ProxyDHCP)](#single_nic)
     -   [4.2 b) Dual NIC (Classic DHCP)](#dual_nic)
--   [5 Editing lts.conf](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Editing_lts.conf)
+-   [5 Editing lts.conf](#lts.conf)
 -   [6 See also](http://wiki.ltsp.org/wiki/Installation/Ubuntu#See_also)
 -   [7 Comments](http://wiki.ltsp.org/wiki/Installation/Ubuntu#Comments)
 
