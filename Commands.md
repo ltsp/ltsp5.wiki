@@ -151,3 +151,13 @@ Usage
 This command updates the client chroots with the server's public ssh keys. Normally, when building a chroot with ltsp-build-client, this is done automatically. You have to use this command when your server changes its IP address.
 
 `root@server #``ltsp-update-sshkeys`
+
+<a name="ltsp_update_kernels"></a>ltsp-update-kernels
+-------------------
+
+Usage
+-----
+
+This command copies the boot/ directory from LTSP chroots to the TFTP directories in order to make them available to PXE clients. Copying kernels from inside NBD images is also supported. CHROOT can be a full path or a subdirectory of the /opt/ltsp base directory, and if it's unset, all available chroots are processed.
+
+`root@server #``ltsp-update-kernels i686`
