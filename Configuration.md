@@ -156,11 +156,5 @@ After booting a thin client, the file is located in /etc/lts.conf on the client.
 | parameter | description | example |
 | ltsp.break=<script-name> | Breaks LTSP init execution before the specified script in /usr/share/ltsp/init-ltsp.d. It opens a shell and when exiting, it continues with the boot process. | ltsp.break=04-server |
 
--  [Page](http://wiki.ltsp.org/wiki/Configuration "View the content page [alt-shift-c]")
--   [Discussion](http://wiki.ltsp.org/mediawiki/index.php?title=Talk:Configuration&action=edit&redlink=1 "Discussion about the content page [alt-shift-t]")
-
--   [Read](http://wiki.ltsp.org/wiki/Configuration)
 -   [View source](http://wiki.ltsp.org/mediawiki/index.php?title=Configuration&action=edit "This page is protected.
     You can view its source [alt-shift-e]")
--   [View history](http://wiki.ltsp.org/mediawiki/index.php?title=Configuration&action=history "Past revisions of this page [alt-shift-h]")
-
