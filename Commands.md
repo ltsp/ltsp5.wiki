@@ -132,4 +132,14 @@ In the finalization phase, you may want to install additional packages that need
         `;;`\
  `esac`\
 
+<a name="ltsp_update_image"></a>ltsp-update-image
+-----------------
+
+Usage
+-----
+
+This command creates an nbd bootable squashfs image for the specified chroot name or architecture. By default this should be a directory in */opt/ltsp*.
+
+`root@server #``ltsp-update-image <name or arch>`
+
 
