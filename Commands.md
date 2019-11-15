@@ -27,7 +27,7 @@ Retrieving package information is distro specific. For this command to fully wor
 ### Example
 
 /usr/share/ltsp/ltsp-info-functions
-
+```shell
 ` # Debian-specific function overrides for ltsp-info`\
  `server_packages() {`\
     `echo server packages:`\
@@ -51,7 +51,7 @@ Retrieving package information is distro specific. For this command to fully wor
         `echo`
     `fi`\
  `}`
-
+```
 <a name="ltsp_build_client"></a>ltsp-build-client
 -----------------
 
