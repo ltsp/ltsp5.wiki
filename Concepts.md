@@ -35,7 +35,7 @@ LTSP is a collection of software that turns a normal GNU/Linux installation into
 
 Other thin-client systems require each client to have software that boots the system to a point to be able to connect to the terminal server. This could be a full-blown operating system, or a minimal OS that simply provides an interface to connect to the server. Systems such as this generally require more maintenance and administration, as the local software that boots the thin-clients may become corrupt or contain bugs that require attention.
 
-LTSP, on the other hand, requires no client-side software. It requires only a [PXE](http://wiki.ltsp.org/wiki/Concepts#PXE) capable network interface, which many thin-clients and PCs have built-in already. This means that you need absolutely no physical storage media (hard disk, compact-flash, etc.) for your thin-client to boot to LTSP. This significantly reduces the amount of administration required to keep your network running.
+LTSP, on the other hand, requires no client-side software. It requires only a PXE capable network interface, which many thin-clients and PCs have built-in already. This means that you need absolutely no physical storage media (hard disk, compact-flash, etc.) for your thin-client to boot to LTSP. This significantly reduces the amount of administration required to keep your network running.
 
 The process of booting a thin-client to an LTSP server is as follows:
 
