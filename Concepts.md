@@ -60,7 +60,7 @@ This is the LTSP project's preferred area to store the chroot, however, differen
 
 The reason why it is called a chroot environment is that to install it, the GNU/Linux command chroot is called to actually set the installation root to */opt/ltsp/<arch>*. From there, a scaled-down version of the distribution is installed. What this means is that for you to manage the chroot, performing such things as updates, all you need to do is use the [ltsp-chroot](http://wiki.ltsp.org/wiki/Ltsp-chroot "Ltsp-chroot") command to change the root of your installation. Then you can use all your tools like you normally would.
 
-<a name="ltsp_network_comp"></a>Network Components\
+<a name="ltsp_network_comp"></a>Network Components
 ------------------
 
 There are two components of a network: hardware and software. This section will give an introduction to both.
