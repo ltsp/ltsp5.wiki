@@ -74,10 +74,8 @@ The possible full usage is different for each distribution, refer to your distro
 
 `user@server $``ltsp-build-client --extra-help`
 
-[![Developer-24x24.png](http://wiki.ltsp.org/mediawiki/images/0/0f/Developer-24x24.png)](http://wiki.ltsp.org/wiki/File:Developer-24x24.png) Plugins
-----------------------------------------------------------------------------------------------------------------------------------------------------
 
-The command is able to perform a distro specific client installation by making use of plugins. When starting, plugins are called by the "load_plugins" function. Common plugins are [located](http://wiki.ltsp.org/wiki/Packaging "Packaging") in /usr/share/ltsp/plugins/ltsp-build-client/common, while vendor-specific plugins are defined in /usr/share/ltsp/plugins/ltsp-build-client/$DISTRO. If a distro plugin has the same filename as a common plugin, it will override the common plugin. The plugin code is used in different phases. A plugin typically only uses some of the available phases.
+The command is able to perform a distro specific client installation by making use of plugins. When starting, plugins are called by the "load_plugins" function. Common plugins are located in /usr/share/ltsp/plugins/ltsp-build-client/common, while vendor-specific plugins are defined in /usr/share/ltsp/plugins/ltsp-build-client/$DISTRO. If a distro plugin has the same filename as a common plugin, it will override the common plugin. The plugin code is used in different phases. A plugin typically only uses some of the available phases.
 
 1.  commandline
 2.  configure
@@ -108,30 +106,30 @@ In the finalization phase, you may want to install additional packages that need
 
 /usr/share/ltsp/plugins/ltsp-build-client/Gentoo/020-rootpath
 
-`
 
- case "$MODE" in
-    commandline)
-        add_option "purge-chroot" "`eval_gettext "purge existing LTSP chroot if present"`" "advanced" "false"
-        ;;
-    configure)
-        if [ "true" = "$option_purge_chroot_value" ]; then
-            PURGE_CHROOT="true"
-        fi
-        ;;
-    before-install)
-        export ROOT=$BASE/$CHROOT
-        if [ -d $ROOT ] ; then
-            if [ "true" = "$PURGE_CHROOT" ]; then
-                # wipe it out, so we can try again
-                rm --force --recursive --one-file-system "$ROOT"
-            else
-                echo "NOTE: Root directory $ROOT already exists, this will lead to problems, please remove it before trying again. Exiting."
-                exit 0
-            fi
-        fi
-        mkdir -p "$ROOT"
-        ;;
- esac
 
-`
+ `case "$MODE" in`\
+    `commandline)`\
+        `add_option "purge-chroot" "`eval_gettext "purge existing LTSP chroot if present"`" "advanced" "false"`\
+        `;;`\
+    `configure)`\
+        `if [ "true" = "$option_purge_chroot_value" ]; then`\
+            `PURGE_CHROOT="true"`\
+        `fi`\
+        `;;`\
+    `before-install)`\
+        `export ROOT=$BASE/$CHROOT`\
+        `if [ -d $ROOT ] ; then`\
+            `if [ "true" = "$PURGE_CHROOT" ]; then`\
+                `# wipe it out, so we can try again`\
+                `rm --force --recursive --one-file-system "$ROOT"`\
+            `else`\
+                `echo "NOTE: Root directory $ROOT already exists, this will lead to problems, please remove it before trying again. Exiting."`\
+                `exit 0`\
+            `fi`\
+        `fi`\
+        `mkdir -p "$ROOT"`\
+        `;;`\
+ `esac`\
+
+
