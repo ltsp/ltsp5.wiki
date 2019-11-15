@@ -28,27 +28,27 @@ Retrieving package information is distro specific. For this command to fully wor
 
 /usr/share/ltsp/ltsp-info-functions
 
-` # Debian-specific function overrides for ltsp-info`
- `server_packages() {`
-    `echo server packages:`
-    `COLUMNS=200 dpkg -l 'ltsp*' 'ldm*' | awk '/ltsp|ldm/{print ,,}'`
+` # Debian-specific function overrides for ltsp-info`\
+ `server_packages() {`\
+    `echo server packages:`\
+    `COLUMNS=200 dpkg -l 'ltsp*' 'ldm*' | awk '/ltsp|ldm/{print ,,}'`\
     `echo`
- `}`
+ `}`\
 
- `chroot_packages() {`
+ `chroot_packages() {`\
     `chroot=`
-    `if [ -f $chroot/var/lib/dpkg/status ]; then`
-        `echo "packages in chroot: $chroot"`
-        `COLUMNS=200 dpkg --root=$chroot -l 'ltsp*' 'ldm*' | awk '/ltsp-client|ldm|ltspfs/{print ,,}'`
-        `echo`
-    `fi`
- `}`
+    `if [ -f $chroot/var/lib/dpkg/status ]; then`\
+        `echo "packages in chroot: $chroot"`\
+        `COLUMNS=200 dpkg --root=$chroot -l 'ltsp*' 'ldm*' | awk '/ltsp-client|ldm|ltspfs/{print ,,}'`\
+        `echo`\
+    `fi`\
+ `}`\
 
- `chroot_release() {`
-    `if [ -x $chroot/usr/bin/lsb_release ]; then`
-        `echo "chroot information: $chroot"`
-        `ROOT=$chroot ltsp-chroot lsb_release --all`
+ `chroot_release() {`\
+    `if [ -x $chroot/usr/bin/lsb_release ]; then`\
+        `echo "chroot information: $chroot"`\
+        `ROOT=$chroot ltsp-chroot lsb_release --all`\
         `echo`
-    `fi`
- `}`
+    `fi`\
+ `}`\
 
