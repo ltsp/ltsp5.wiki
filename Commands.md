@@ -107,30 +107,31 @@ In the finalization phase, you may want to install additional packages that need
 /usr/share/ltsp/plugins/ltsp-build-client/Gentoo/020-rootpath
 
 
-
- `case "$MODE" in`\
-    `commandline)`\
-        `add_option "purge-chroot" "`eval_gettext "purge existing LTSP chroot if present"`" "advanced" "false"`\
-        `;;`\
-    `configure)`\
-        `if [ "true" = "$option_purge_chroot_value" ]; then`\
-            `PURGE_CHROOT="true"`\
-        `fi`\
-        `;;`\
-    `before-install)`\
-        `export ROOT=$BASE/$CHROOT`\
-        `if [ -d $ROOT ] ; then`\
-            `if [ "true" = "$PURGE_CHROOT" ]; then`\
-                `# wipe it out, so we can try again`\
-                `rm --force --recursive --one-file-system "$ROOT"`\
-            `else`\
-                `echo "NOTE: Root directory $ROOT already exists, this will lead to problems, please remove it before trying again. Exiting."`\
-                `exit 0`\
-            `fi`\
-        `fi`\
-        `mkdir -p "$ROOT"`\
-        `;;`\
- `esac`\
+```shell
+ `case "$MODE" in`
+    `commandline)`
+        `add_option "purge-chroot" "`eval_gettext "purge existing LTSP chroot if present"`" "advanced" "false"`
+        `;;`
+    `configure)`
+        `if [ "true" = "$option_purge_chroot_value" ]; then`
+            `PURGE_CHROOT="true"`
+        `fi`
+        `;;`
+    `before-install)`
+        `export ROOT=$BASE/$CHROOT`
+        `if [ -d $ROOT ] ; then`
+            `if [ "true" = "$PURGE_CHROOT" ]; then`
+                `# wipe it out, so we can try again`
+                `rm --force --recursive --one-file-system "$ROOT"`
+            `else`
+                `echo "NOTE: Root directory $ROOT already exists, this will lead to problems, please remove it before trying again. Exiting."`
+                `exit 0`
+            `fi`
+        `fi`
+        `mkdir -p "$ROOT"`
+        `;;`
+ `esac`
+```
 
 <a name="ltsp_update_image"></a>ltsp-update-image
 -----------------
@@ -184,14 +185,14 @@ Updating or generating a configuration file for a service, requires the service 
 /usr/share/ltsp/ltsp-config-functions
 
 
-
-` # Gentoo-specific function overrides for ltsp-config`\
-
- `service() {`\
-    `if [ -x /sbin/rc-service ]; then`\
-        `rc-service "$@"`\
-    `fi`\
+```shell
+` # Gentoo-specific function overrides for ltsp-config`
+ `service() {`
+    `if [ -x /sbin/rc-service ]; then`
+        `rc-service "$@"`
+    `fi`
  `}`
+```
 
 <a name="ltsp_chroot"></a>ltsp-chroot
 -----------
@@ -214,14 +215,16 @@ Typically mounting the package cache is distribution specific. This function typ
 
 /usr/share/ltsp/ltsp-chroot-functions
 
- `# Gentoo-specific function overrides for ltsp-chroot`\
+```shell
+ `# Gentoo-specific function overrides for ltsp-chroot`
 
- `mount_package_cache() {`\
-    `mark_mount --bind /usr/portage "$ROOT/usr/portage"`\
-    `mark_mount --bind "/usr/portage/packages/${ARCH}" "$ROOT/usr/portage/packages"`\
-    `# remove if ltsp ever in portage tree`\
-    `mark_mount --bind "/var/lib/layman" "$ROOT/var/lib/layman"`\
+ `mount_package_cache() {`
+    `mark_mount --bind /usr/portage "$ROOT/usr/portage"`
+    `mark_mount --bind "/usr/portage/packages/${ARCH}" "$ROOT/usr/portage/packages"`
+    `# remove if ltsp ever in portage tree`
+    `mark_mount --bind "/var/lib/layman" "$ROOT/var/lib/layman"`
  `}`
+```
 
 <a name="ltsp_local_apps"></a>ltsp-localapps
 --------------
