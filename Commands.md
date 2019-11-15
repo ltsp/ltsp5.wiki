@@ -33,7 +33,7 @@ Retrieving package information is distro specific. For this command to fully wor
     `echo server packages:`\
     `COLUMNS=200 dpkg -l 'ltsp*' 'ldm*' | awk '/ltsp|ldm/{print ,,}'`\
     `echo`
- `}`\
+ `}`
 
  `chroot_packages() {`\
     `chroot=`
@@ -42,7 +42,7 @@ Retrieving package information is distro specific. For this command to fully wor
         `COLUMNS=200 dpkg --root=$chroot -l 'ltsp*' 'ldm*' | awk '/ltsp-client|ldm|ltspfs/{print ,,}'`\
         `echo`\
     `fi`\
- `}`\
+ `}`
 
  `chroot_release() {`\
     `if [ -x $chroot/usr/bin/lsb_release ]; then`\
@@ -50,5 +50,5 @@ Retrieving package information is distro specific. For this command to fully wor
         `ROOT=$chroot ltsp-chroot lsb_release --all`\
         `echo`
     `fi`\
- `}`\
+ `}`
 
