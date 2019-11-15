@@ -1,6 +1,6 @@
 **Note** The resources listed below are very old and in many cases not up-to-date. Some links may or may not work. If you are doing a new install, please use the latest LTSP version.
 
-LTSP is packaged in various distributions. The links below point to each [distribution's](http://wiki.ltsp.org/wiki/Category:Distro "Category:Distro") installation page. If your favorite distribution is not listed below, you can also package it directly from the [upstream sources](https://code.launchpad.net/ltsp). You can use the [packaging instructions](http://wiki.ltsp.org/wiki/Packaging "Packaging") as a guideline.
+LTSP is packaged in various distributions. The links below point to each distribution's  installation page. If your favorite distribution is not listed below, you can also package it directly from the [upstream sources](https://code.launchpad.net/ltsp). You can use the packaging instructions  as a guideline.
 
 | [![Debian-24x24.png](http://wiki.ltsp.org/mediawiki/images/b/bb/Debian-24x24.png)](http://wiki.ltsp.org/wiki/File:Debian-24x24.png) | [Debian](http://wiki.debian.org/LTSP/Howto) |
 | [![Fedora-24x24.png](http://wiki.ltsp.org/mediawiki/images/5/5a/Fedora-24x24.png)](http://wiki.ltsp.org/wiki/File:Fedora-24x24.png) | [Fedora/k12linux](https://fedorahosted.org/k12linux/wiki/InstallGuide) |
@@ -8,9 +8,8 @@ LTSP is packaged in various distributions. The links below point to each [distri
 | [![Suse-24x24.png](http://wiki.ltsp.org/mediawiki/images/0/0b/Suse-24x24.png)](http://wiki.ltsp.org/wiki/File:Suse-24x24.png) | [openSUSE](http://en.opensuse.org/SDB:Easy-LTSP_quick_start) |
 | [![Ubuntu-24x24.png](http://wiki.ltsp.org/mediawiki/images/f/fb/Ubuntu-24x24.png)](http://wiki.ltsp.org/wiki/File:Ubuntu-24x24.png) | [Ubuntu](https://help.ubuntu.com/community/UbuntuLTSP/LTSPQuickInstall) |
 
-**older releases:** LTSP-4.2 is still available for [download](http://ltsp.mirrors.tds.net/pub/ltsp/). However it's very old, unmaintained and unsupported.
+**older releases:** LTSP-4.2 is still available for [download](http://ltsp.mirrors.tds.net/pub/ltsp/). However it's very old, (no, seriously, it is **VERY old**) unmaintained and unsupported.
 
-|
 
 Contents
 --------
