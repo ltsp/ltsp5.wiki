@@ -142,4 +142,12 @@ This command creates an nbd bootable squashfs image for the specified chroot nam
 
 `root@server #``ltsp-update-image <name or arch>`
 
+<a name="ltsp_update_sshkeys"></a>ltsp-update-sshkeys
+-------------------
 
+Usage
+-----
+
+This command updates the client chroots with the server's public ssh keys. Normally, when building a chroot with ltsp-build-client, this is done automatically. You have to use this command when your server changes its IP address.
+
+`root@server #``ltsp-update-sshkeys`
