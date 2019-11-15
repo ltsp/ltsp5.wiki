@@ -134,7 +134,7 @@ A typical network requires a filtering policy to be implemented, which can easil
 
 A firewall is usually a service on the server, but often DSL routers have the basic functionality of a firewall too. A firewall can protect your server (and clients) by restricting or allowing computers on the Internet from initiating connections into your server or network. There are many programs available for different distros. On Ubuntu and Debian we recommend using gufw (uncomplicated firewall), while Fedora has Fedora Firewall GUI, and SuSE has Yast2 Firewall. If they are not already installed, you can simply install them with your distro's package manager.
 
-<a name="ltsp_network_boot"></a>Network Boot\
+<a name="ltsp_network_boot"></a>Network Boot
 ------------
 
 Getting the thin client to boot over the network can be accomplished in a variety of ways, using a boot ROM or local media.
