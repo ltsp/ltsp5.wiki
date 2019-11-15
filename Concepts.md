@@ -31,8 +31,6 @@ Contents
 <a name="how_ltsp_works"></a>How LTSP Works
 --------------
 
-[![Ltsp diagram.gif](http://wiki.ltsp.org/mediawiki/images/c/c9/Ltsp_diagram.gif)](http://wiki.ltsp.org/wiki/File:Ltsp_diagram.gif)
-
 LTSP is a collection of software that turns a normal GNU/Linux installation into a terminal server. This allows low-powered, low-cost thin-clients (or legacy hardware you already own) to be used as terminals to the thin-client server. LTSP is unique from other thin-client systems in that it is considered by many as the easiest to maintain.
 
 Other thin-client systems require each client to have software that boots the system to a point to be able to connect to the terminal server. This could be a full-blown operating system, or a minimal OS that simply provides an interface to connect to the server. Systems such as this generally require more maintenance and administration, as the local software that boots the thin-clients may become corrupt or contain bugs that require attention.
@@ -41,8 +39,8 @@ LTSP, on the other hand, requires no client-side software. It requires only a [P
 
 The process of booting a thin-client to an LTSP server is as follows:
 
-1\.  Thin-clients boot via a protocol called [PXE](http://wiki.ltsp.org/wiki/Concepts#PXE) (Pre-eXecution Environment)\
-2\.  PXE requests an IP address from a local [DHCP server](http://wiki.ltsp.org/wiki/Concepts#DHCP_.28Dynamic_Host_Configuration_Protocol.29).\
+1\.  Thin-clients boot via a protocol called PXE\
+2\.  PXE requests an IP address from a local DHCP server\
 3\.  The DHCP server passes additional parameters to the thin-client and downloads a Linux initramfs filesystem image via TFTP into a RAM disk on the client itself.\
 4\.  The thin-client then boots the downloaded Linux initramfs image, detects hardware, and connects to the LTSP server's X session (normally handled by ldm).
 
@@ -56,9 +54,9 @@ This scaled-down GNU/Linux installation, customized so that it's efficient to bo
 
 They'll normally live under */opt/ltsp* on the server, with sub directories for each of the architectures. For instance, if you have a lab full of old Power PC Macs, and older PC's, you'll have an */opt/ltsp/ppc* and an */opt/ltsp/i386* directory on the server.
 
-This is the LTSP project's preferred area to store the chroot, however, different distros that support LTSP are free to change this. Check with your [distro's](http://wiki.ltsp.org/wiki/Category:Distro "Category:Distro") specific LTSP documentation to see where the LTSP chroot is stored.
+This is the LTSP project's preferred area to store the chroot, however, different distros that support LTSP are free to change this. Check with your distro's specific LTSP documentation to see where the LTSP chroot is stored.
 
-The reason why it is called a chroot environment is that to install it, the GNU/Linux command chroot is called to actually set the installation root to */opt/ltsp/<arch>*. From there, a scaled-down version of the distribution is installed. What this means is that for you to manage the chroot, performing such things as updates, all you need to do is use the [ltsp-chroot](http://wiki.ltsp.org/wiki/Ltsp-chroot "Ltsp-chroot") command to change the root of your installation. Then you can use all your tools like you normally would.
+The reason why it is called a chroot environment is that to install it, the GNU/Linux command chroot is called to actually set the installation root to */opt/ltsp/<arch>*. From there, a scaled-down version of the distribution is installed. What this means is that for you to manage the chroot, performing such things as updates, all you need to do is use the ltsp-chroot command to change the root of your installation. Then you can use all your tools like you normally would.
 
 <a name="ltsp_network_comp"></a>Network Components
 ------------------
@@ -151,7 +149,7 @@ Etherboot is a very popular [open-source](http://etherboot.org) bootrom project.
 
 Part of the 'Wired for Management' specification from the late 1990's included a specification for a boot ROM technology known as the Preboot eXecution Environment, commonly abbreviated as PXE. It enables computers to boot from a network image and allows computers to function without local storage of any kind. It also enables system administrators to centrally configure how computers should boot. This is the default method that LTSP uses to boot thin and fat clients, although it is also possible to boot clients that do not support PXE from local media.
 
-A PXE ROM is available in most wired network cards nowadays. You often have to change the settings in the BIOS of a computer to make network the first boot device. For onboard network cards you often seperately have to enable the PXE ROM in the BIOS. During succesful PXE boot, the network cards ROM requests a DHCP lease from the network. The DHCP server tells the client where on the network it can find an image to boot from, which the PXE environment then downloads to start the computer.
+A PXE ROM is available in most wired network cards nowadays. You often have to change the settings in the BIOS of a computer to make network the first boot device. For onboard network cards you often separately have to enable the PXE ROM in the BIOS. During successful PXE boot, the network cards ROM requests a DHCP lease from the network. The DHCP server tells the client where on the network it can find an image to boot from, which the PXE environment then downloads to start the computer.
 
 Wireless network cards generally do not support PXE.
 
