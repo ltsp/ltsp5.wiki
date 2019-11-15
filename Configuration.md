@@ -11,9 +11,6 @@
         -   [2.1.2 Variable Assignments](#configuration_client_variable_assignments)
         -   [2.1.3 LIKE](#configuration_client_like)
     -   [2.2 File](#configuration_client_file)
--   [3 Kernel Parameters](#configuration_kernel_parameters)
-
- |
 
 # <a name="configuration_server"></a>configuration_ltsp-server.conf
 ------
@@ -150,11 +147,3 @@ After booting a thin client, the file is located in /etc/lts.conf on the client.
 
 `user@client $``getltscfg -a`
 
-<a name="configuration_kernel_parameters"></a>Kernel Parameters
------------------
-
-| parameter | description | example |
-| ltsp.break=<script-name> | Breaks LTSP init execution before the specified script in /usr/share/ltsp/init-ltsp.d. It opens a shell and when exiting, it continues with the boot process. | ltsp.break=04-server |
-
--   [View source](http://wiki.ltsp.org/mediawiki/index.php?title=Configuration&action=edit "This page is protected.
-    You can view its source [alt-shift-e]")
