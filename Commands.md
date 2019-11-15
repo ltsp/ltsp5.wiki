@@ -235,11 +235,7 @@ If you want apps to run on the client itself, a few changes need to be made. Fir
 
 lts.conf
 
-`
-
-   LOCAL_APPS = True
-
-`
+  ` LOCAL_APPS = True`
 
 Each application which has to run locally, needs to be installed in the client chroot. You can do this by updating your client chroot environment and installing the desired packages. It is also possible to combine this with your ltsp-build-client by adding the packages to the build client configuration. After rebooting the client you can now run any application which is installed in the chroot by issuing the following command:
 
