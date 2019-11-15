@@ -6,8 +6,7 @@
 -   [6 ltsp-config](#ltsp_config)
 -   [7 ltsp-chroot](#ltsp_chroot)
 -   [8 ltsp-local-apps](#ltsp_local_apps)
--   [9 ltsp-remote-apps](#ltsp_remote_apps)
--   [10 nbdswapd](#ltsp_nbdswapd)
+-   [9 nbdswapd](#ltsp_nbdswapd)
 
 <a name="ltsp_info"></a>ltsp-info
 ---------
@@ -240,3 +239,4 @@ lts.conf
 Each application which has to run locally, needs to be installed in the client chroot. You can do this by updating your client chroot environment and installing the desired packages. It is also possible to combine this with your ltsp-build-client by adding the packages to the build client configuration. After rebooting the client you can now run any application which is installed in the chroot by issuing the following command:
 
 `user@server $``ltsp-localapps xterm`
+
