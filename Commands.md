@@ -52,47 +52,25 @@ Retrieving package information is distro specific. For this command to fully wor
     `fi`\
  `}`
 
-<a name="ltsp_build_client"></>ltsp-build-client
+<a name="ltsp_build_client"></a>ltsp-build-client
 -----------------
-
-Jump to: [navigation](http://wiki.ltsp.org/wiki/Ltsp-build-client#mw-head), [search](http://wiki.ltsp.org/wiki/Ltsp-build-client#p-search)
-
-|
-
-Contents
---------
-
- [[hide](http://wiki.ltsp.org/wiki/Ltsp-build-client#)] 
-
--   [1 Usage](http://wiki.ltsp.org/wiki/Ltsp-build-client#Usage)
--   [2 Plugins](http://wiki.ltsp.org/wiki/Ltsp-build-client#Plugins)
-    -   [2.1 Commandline](http://wiki.ltsp.org/wiki/Ltsp-build-client#Commandline)
-    -   [2.2 Configure](http://wiki.ltsp.org/wiki/Ltsp-build-client#Configure)
-    -   [2.3 Install](http://wiki.ltsp.org/wiki/Ltsp-build-client#Install)
-    -   [2.4 Finalization](http://wiki.ltsp.org/wiki/Ltsp-build-client#Finalization)
-    -   [2.5 Example](http://wiki.ltsp.org/wiki/Ltsp-build-client#Example)
-
- |
 
 Usage
 -----
 
-The default behavior of ltsp-build-client can be configured with commandline options or using the [ltsp-build-client.conf](http://wiki.ltsp.org/wiki/Configuration#ltsp-build-client.conf "Configuration") configuration file.
 
-| commandline option | config option | description | notes |
-| arch | ARCH | set the target architecture |\
- |
-| base | BASE | set the default base install directory | preferably, set this config in [ltsp-server.conf](http://wiki.ltsp.org/wiki/Configuration#ltsp-server.conf "Configuration") |
-| chroot | CHROOT | set the name of the chroot | if not set, the value for arch becomes the name |
-| config | - | load a user specific configuration file |\
- |
-| debug | DEBUG | enable debug support |\
- |
-| exclude | EXCLUDE | exclude packages from the initial chroot |\
- |
-| purge-chroot | PURGE_CHROOT | purge existing LTSP chroot if present | think twice to set in config file |
 
-The possible full usage is different for each distribution, refer to your [distro's installation](http://wiki.ltsp.org/wiki/Installation "Installation") page for those details. Also, the following command shows all distro specific options:
+| commandline option | config option | description                              | notes                                           |
+|--------------------|---------------|------------------------------------------|-------------------------------------------------|
+| arch               | ARCH          | set the target architecture              |                                                 |
+| base               | BASE          | set the default base install directory   | preferably, set this config in ltsp-server.conf |
+| chroot             | CHROOT        | set the name of the chroot               | if not set, the value for arch becomes the name |
+| config             | -             | load a user specific configuration file  |                                                 |
+| debug              | DEBUG         | enable debug support                     |                                                 |
+| exclude            | EXCLUDE       | exclude packages from the initial chroot |                                                 |
+| purge-chroot       | PURGE_CHROOT  | purge existing LTSP chroot if present    | think twice to set in config file               |
+
+The possible full usage is different for each distribution, refer to your distro's installation page for those details. Also, the following command shows all distro specific options:
 
 `user@server $``ltsp-build-client --extra-help`
 
