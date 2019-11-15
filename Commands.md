@@ -6,7 +6,8 @@
 -   [6 ltsp-config](#ltsp_config)
 -   [7 ltsp-chroot](#ltsp_chroot)
 -   [8 ltsp-local-apps](#ltsp_local_apps)
--   [9 nbdswapd](#ltsp_nbdswapd)
+-   9 ltsp-remoteapps **no content**
+-   10 nbdswapd **no content**
 
 <a name="ltsp_info"></a>ltsp-info
 ---------
