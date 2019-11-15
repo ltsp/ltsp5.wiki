@@ -223,7 +223,7 @@ Typically mounting the package cache is distribution specific. This function typ
     `mark_mount --bind "/var/lib/layman" "$ROOT/var/lib/layman"`\
  `}`
 
-<a name="ltsp_localapps"></a>ltsp-localapps
+<a name="ltsp_local_apps"></a>ltsp-localapps
 --------------
 
 Applications typically run on the server, and display their output on the thin client display. With LTSP, it is possible to run an application on the thin client, thereby utilizing more of the local resources and putting less of a load on the server. We call this Local Apps.
