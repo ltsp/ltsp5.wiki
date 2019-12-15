@@ -5,6 +5,5 @@ We need help in archiving the content of the following sites, which are schedule
 
 * http://wiki.ltsp.org
 * https://help.ubuntu.com/community/UbuntuLTSP
-* http://www.ltsp.org
 
 Please read https://sourceforge.net/p/ltsp/mailman/message/36808000/ for how to contribute.
