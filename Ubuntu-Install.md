@@ -1,13 +1,9 @@
-his page is the official documentation for installing the old LTSP 5 in Ubuntu 18.04. For the newer LTSP 19+, see <https://ltsp.github.io>.
+This page is the official documentation for installing the old LTSP 5 in Ubuntu 18.04. For the newer LTSP 19+, see https://ltsp.org.
 
 All of the commands mentioned below should be run as root, which means you should initially run `sudo -i` on Ubuntu or `su -` on Debian.
 
-|
-
 Contents
 --------
-
- [[hide](http://wiki.ltsp.org/wiki/Installation/Ubuntu#)] 
 
 -   [1 Server installation](#server_install)
 -   [2 Adding the Greek schools PPA](#greek_PPA)
@@ -20,8 +16,6 @@ Contents
 -   [5 Editing lts.conf](#lts.conf)
 -   [6 See also](#see_also)
 -   [7 Comments](#comments)
-
- |
 
 ### <a name="server_install"></a>Server installation
 ----------------------
